@@ -7,8 +7,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="theme-color" content="#f2f2f7">
-    <meta name="description" content="Go! Scanner Pro v9.0 - Escáner y auditoría de planillas ultra-fluido">
-    <title>Go! Scanner Pro v9.0</title>
+    <meta name="description" content="Go! Scanner Pro v9.1 - Escáner y auditoría de planillas ultra-fluido">
+    <title>Go! Scanner Pro v9.1</title>
     
     <!-- PWA Manifest & Icons -->
     <link rel="manifest" id="manifest-link">
@@ -29,31 +29,38 @@
            APPLE iOS 18 DESIGN SYSTEM & 120 FPS GPU ACCELERATION
            ========================================================= */
         :root {
+            color-scheme: light;
             --bg-primary: #f2f2f7;
             --bg-secondary: #ffffff;
             --bg-tertiary: #e5e5ea;
             --bg-grouped: #f2f2f7;
             --label-primary: #000000;
-            --label-secondary: #8e8e93;
-            --label-tertiary: #aeaeb2;
-            --separator: rgba(60, 60, 67, 0.14);
+            --label-secondary: #6c6c70;
+            --label-tertiary: #8e8e93;
+            --separator: rgba(60, 60, 67, 0.16);
             
-            --ios-blue: #007aff;
-            --ios-indigo: #5856d6;
-            --ios-green: #34c759;
-            --ios-orange: #ff9500;
-            --ios-red: #ff3b30;
-            --ios-teal: #30b0c7;
+            --ios-blue: #0066d6;
+            --ios-indigo: #4b49c4;
+            --ios-green: #1b873f;
+            --ios-orange: #b85d00;
+            --ios-red: #d32f2f;
+            --ios-teal: #00748a;
             
             --tint-blue: rgba(0, 122, 255, 0.12);
             --tint-green: rgba(52, 199, 89, 0.14);
             --tint-orange: rgba(255, 149, 0, 0.14);
             --tint-red: rgba(255, 59, 48, 0.12);
             
-            --glass-bg: rgba(255, 255, 255, 0.78);
-            --glass-border: rgba(255, 255, 255, 0.5);
-            --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
-            --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.12);
+            --glass-bg: rgba(255, 255, 255, 0.82);
+            --glass-border: rgba(255, 255, 255, 0.55);
+            --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.05);
+            --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.14);
+            
+            --money-grad: linear-gradient(135deg, #007aff, #0b8ba3);
+            --perf-bg: linear-gradient(135deg, rgba(0, 122, 255, 0.08), rgba(88, 86, 214, 0.08));
+            --perf-bg-good: linear-gradient(135deg, rgba(52, 199, 89, 0.16), rgba(48, 176, 199, 0.12));
+            --perf-bg-bad: linear-gradient(135deg, rgba(255, 59, 48, 0.14), rgba(255, 149, 0, 0.12));
+            --badge-icon-bg: #ffffff;
             
             --spring-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
             --spring-snappy: cubic-bezier(0.22, 1, 0.36, 1);
@@ -63,31 +70,38 @@
         }
 
         .dark-mode {
+            color-scheme: dark;
             --bg-primary: #000000;
             --bg-secondary: #1c1c1e;
             --bg-tertiary: #2c2c2e;
             --bg-grouped: #000000;
-            --label-primary: #ffffff;
-            --label-secondary: #98989d;
-            --label-tertiary: #636366;
-            --separator: rgba(84, 84, 88, 0.38);
+            --label-primary: #f5f5f7;
+            --label-secondary: #aeaeb2;
+            --label-tertiary: #8e8e93;
+            --separator: rgba(142, 142, 147, 0.32);
             
-            --ios-blue: #0a84ff;
-            --ios-indigo: #5e5ce6;
-            --ios-green: #30d158;
-            --ios-orange: #ff9f0a;
-            --ios-red: #ff453a;
+            --ios-blue: #409cff;
+            --ios-indigo: #7d7aff;
+            --ios-green: #32d74b;
+            --ios-orange: #ffb340;
+            --ios-red: #ff6961;
             --ios-teal: #64d2ff;
             
-            --tint-blue: rgba(10, 132, 255, 0.18);
-            --tint-green: rgba(48, 209, 88, 0.18);
-            --tint-orange: rgba(255, 159, 10, 0.18);
-            --tint-red: rgba(255, 69, 58, 0.18);
+            --tint-blue: rgba(64, 156, 255, 0.22);
+            --tint-green: rgba(50, 215, 75, 0.20);
+            --tint-orange: rgba(255, 179, 64, 0.22);
+            --tint-red: rgba(255, 105, 97, 0.22);
             
-            --glass-bg: rgba(28, 28, 30, 0.78);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.4);
-            --shadow-float: 0 14px 36px rgba(0, 0, 0, 0.65);
+            --glass-bg: rgba(28, 28, 30, 0.86);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.45);
+            --shadow-float: 0 14px 36px rgba(0, 0, 0, 0.72);
+
+            --money-grad: linear-gradient(135deg, #409cff, #64d2ff);
+            --perf-bg: linear-gradient(135deg, rgba(64, 156, 255, 0.14), rgba(100, 210, 255, 0.10));
+            --perf-bg-good: linear-gradient(135deg, rgba(50, 215, 75, 0.20), rgba(100, 210, 255, 0.12));
+            --perf-bg-bad: linear-gradient(135deg, rgba(255, 105, 97, 0.20), rgba(255, 179, 64, 0.14));
+            --badge-icon-bg: #2c2c2e;
         }
 
         * {
@@ -98,7 +112,20 @@
             -webkit-touch-callout: none;
         }
 
-        input, textarea {
+        button, input, select, textarea {
+            font-family: inherit;
+        }
+
+        button {
+            color: inherit;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: var(--label-secondary);
+            opacity: 0.78;
+        }
+
+        input, textarea, select {
             -webkit-user-select: auto;
             user-select: auto;
             -webkit-touch-callout: default;
@@ -106,12 +133,11 @@
 
         button, a, .tap-scale {
             touch-action: manipulation;
-            will-change: transform;
-            transition: transform 0.22s var(--spring-snappy), opacity 0.2s ease, background-color 0.2s ease;
+            transition: transform 0.16s var(--spring-snappy), opacity 0.16s ease, background-color 0.2s ease, border-color 0.2s ease;
         }
 
         button:active, .tap-scale:active {
-            transform: scale(0.95) translate3d(0,0,0);
+            transform: scale(0.95) translate3d(0, 0, 0);
         }
 
         body {
@@ -217,27 +243,49 @@
             background: var(--ios-blue);
             color: #ffffff;
             border-color: var(--ios-blue);
-            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.35);
+        }
+
+        .date-pill.past-week {
+            border-color: var(--ios-orange);
+            color: var(--ios-orange);
+        }
+
+        .offline-pill {
+            display: none;
+            align-items: center;
+            gap: 4px;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 20px;
+            background: var(--tint-orange);
+            color: var(--ios-orange);
+            letter-spacing: 0.2px;
+        }
+        .offline-pill.show {
+            display: inline-flex;
         }
 
         .date-pill .pill-dot {
             font-size: 11px;
             padding: 1px 6px;
             border-radius: 10px;
-            background: rgba(142, 142, 147, 0.16);
+            background: rgba(142, 142, 147, 0.2);
             color: inherit;
         }
         .date-pill.active .pill-dot {
-            background: rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.26);
         }
 
         /* --- MAIN SCROLL VIEWPORT --- */
         .main-viewport {
             flex: 1;
             overflow-y: auto;
-            padding: 14px 16px 130px 16px;
+            padding: 14px 16px 136px 16px;
             scroll-behavior: smooth;
             -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
         }
 
         /* --- BENTO METRICS GRID --- */
@@ -251,7 +299,7 @@
         .bento-card {
             background: var(--bg-secondary);
             border-radius: var(--radius-lg);
-            padding: 12px 10px;
+            padding: 12px 8px;
             box-shadow: var(--shadow-card);
             border: 0.5px solid var(--separator);
             display: flex;
@@ -259,6 +307,8 @@
             align-items: center;
             justify-content: center;
             text-align: center;
+            color: var(--label-primary);
+            min-width: 0;
         }
 
         .bento-card.clickable {
@@ -267,12 +317,14 @@
         }
 
         .bento-val {
-            font-size: 22px;
+            font-size: 21px;
             font-weight: 800;
-            letter-spacing: -0.7px;
+            letter-spacing: -0.6px;
             font-variant-numeric: tabular-nums;
             line-height: 1.15;
             margin-top: 2px;
+            color: var(--label-primary);
+            white-space: nowrap;
         }
 
         .bento-label {
@@ -282,11 +334,14 @@
             display: flex;
             align-items: center;
             gap: 3px;
+            white-space: nowrap;
         }
 
         .bento-money {
-            background: linear-gradient(135deg, var(--ios-blue), var(--ios-teal));
+            color: var(--ios-blue);
+            background: var(--money-grad);
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
@@ -298,35 +353,79 @@
             border: 0.5px solid var(--separator);
             margin-bottom: 14px;
             overflow: hidden;
+            color: var(--label-primary);
         }
 
         .perf-header {
             padding: 13px 16px;
             display: flex;
+            flex-direction: column;
+            gap: 10px;
+            cursor: pointer;
+            background: var(--perf-bg);
+            color: var(--label-primary);
+        }
+
+        .perf-header-top {
+            display: flex;
             justify-content: space-between;
             align-items: center;
-            cursor: pointer;
-            background: linear-gradient(135deg, rgba(0, 122, 255, 0.08), rgba(88, 86, 214, 0.08));
+            width: 100%;
+        }
+
+        .goal-progress-wrap {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .goal-progress-track {
+            width: 100%;
+            height: 6px;
+            border-radius: 6px;
+            background: rgba(142, 142, 147, 0.22);
+            overflow: hidden;
+        }
+        .goal-progress-fill {
+            height: 100%;
+            width: 0%;
+            border-radius: 6px;
+            background: var(--ios-blue);
+            transition: width 0.45s var(--spring-snappy), background-color 0.3s ease;
+        }
+        .perf-card.good .goal-progress-fill {
+            background: var(--ios-green);
+        }
+        .goal-progress-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--label-secondary);
+            font-variant-numeric: tabular-nums;
         }
 
         .perf-card.good .perf-header {
-            background: linear-gradient(135deg, rgba(52, 199, 89, 0.16), rgba(48, 176, 199, 0.12));
+            background: var(--perf-bg-good);
         }
 
         .perf-card.bad .perf-header {
-            background: linear-gradient(135deg, rgba(255, 59, 48, 0.14), rgba(255, 149, 0, 0.12));
+            background: var(--perf-bg-bad);
         }
 
         .perf-badge-icon {
             width: 34px;
             height: 34px;
             border-radius: 10px;
-            background: var(--bg-secondary);
+            background: var(--badge-icon-bg);
+            border: 0.5px solid var(--separator);
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 17px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            flex-shrink: 0;
         }
 
         .average-details-wrapper {
@@ -399,8 +498,7 @@
             align-items: center;
             box-shadow: var(--shadow-card);
             border: 0.5px solid var(--separator);
-            will-change: transform, opacity;
-            animation: cardSlideUp 0.35s var(--spring-snappy) backwards;
+            contain: layout paint;
             cursor: pointer;
         }
 
@@ -412,11 +510,6 @@
         .record-card.repetido {
             background: var(--tint-red);
             border-color: var(--ios-red);
-        }
-
-        @keyframes cardSlideUp {
-            from { opacity: 0; transform: translate3d(0, 14px, 0); }
-            to { opacity: 1; transform: translate3d(0, 0, 0); }
         }
 
         .rec-index {
@@ -535,10 +628,6 @@
             fill: currentColor;
         }
 
-        .tab-item.active-tab {
-            color: var(--ios-blue);
-        }
-
         .scan-center-btn {
             width: 58px;
             height: 58px;
@@ -568,12 +657,12 @@
         /* --- DYNAMIC ISLAND NOTIFICATION --- */
         .dynamic-island {
             position: fixed;
-            top: -70px;
+            top: -80px;
             left: 50%;
             transform: translate3d(-50%, 0, 0);
-            background: #000000;
-            color: #ffffff;
-            padding: 10px 20px;
+            background: #111113;
+            color: #f5f5f7;
+            padding: 10px 18px;
             border-radius: 28px;
             font-size: 13px;
             font-weight: 700;
@@ -581,20 +670,41 @@
             align-items: center;
             gap: 8px;
             z-index: 5000;
-            box-shadow: 0 10px 28px rgba(0,0,0,0.4);
-            border: 1px solid rgba(255,255,255,0.14);
-            transition: top 0.45s var(--spring-bounce);
+            box-shadow: 0 10px 28px rgba(0,0,0,0.48);
+            border: 1px solid rgba(255,255,255,0.16);
+            transition: top 0.42s var(--spring-bounce);
             white-space: nowrap;
+            max-width: 92vw;
         }
         .dynamic-island.show {
             top: max(12px, env(safe-area-inset-top));
+        }
+        .di-text-span {
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .di-undo-btn {
+            display: none;
+            border: none;
+            background: rgba(64, 156, 255, 0.25);
+            color: #64b5ff;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 14px;
+            cursor: pointer;
+            margin-left: 4px;
+            flex-shrink: 0;
+        }
+        .di-undo-btn.show {
+            display: inline-flex;
         }
 
         /* --- BOTTOM SHEETS & OVERLAYS --- */
         .ios-backdrop {
             position: fixed;
             inset: 0;
-            background: rgba(0, 0, 0, 0.45);
+            background: rgba(0, 0, 0, 0.5);
             backdrop-filter: blur(6px);
             -webkit-backdrop-filter: blur(6px);
             opacity: 0;
@@ -613,15 +723,19 @@
             right: 0;
             bottom: 0;
             background: var(--bg-primary);
+            color: var(--label-primary);
             border-radius: 28px 28px 0 0;
+            border-top: 0.5px solid var(--separator);
             padding: 12px 20px max(24px, env(safe-area-inset-bottom)) 20px;
             transform: translate3d(0, 105%, 0);
-            transition: transform 0.38s var(--spring-snappy);
+            transition: transform 0.36s var(--spring-snappy);
             z-index: 210;
             max-height: 88vh;
+            max-height: 88dvh;
             display: flex;
             flex-direction: column;
-            box-shadow: 0 -10px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 -10px 40px rgba(0,0,0,0.28);
+            overscroll-behavior: contain;
         }
         .ios-sheet.active {
             transform: translate3d(0, 0, 0);
@@ -719,13 +833,15 @@
             overflow-y: auto;
             padding: 16px 16px 40px 16px;
             -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+            color: var(--label-primary);
         }
 
         /* --- CENTER DIALOGS (CUSTOM ALERT/CONFIRM/PROMPT & EDIT) --- */
         .center-overlay {
             position: fixed;
             inset: 0;
-            background: rgba(0, 0, 0, 0.5);
+            background: rgba(0, 0, 0, 0.54);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             z-index: 3500;
@@ -744,37 +860,48 @@
 
         .center-card {
             background: var(--bg-secondary);
+            color: var(--label-primary);
             width: 100%;
             max-width: 340px;
             border-radius: 24px;
             padding: 22px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.35);
             border: 0.5px solid var(--separator);
             transform: scale(0.9);
             transition: transform 0.28s var(--spring-bounce);
+            max-height: 90dvh;
+            overflow-y: auto;
         }
         .center-overlay.active .center-card {
             transform: scale(1);
         }
 
         /* --- SEARCH SPOTLIGHT --- */
+        #search-overlay {
+            z-index: 2400;
+        }
         .spotlight-bar {
             position: fixed;
-            top: -120px;
+            top: -140px;
             left: 50%;
             transform: translate3d(-50%, 0, 0);
             width: 92%;
             max-width: 440px;
             background: var(--bg-secondary);
+            color: var(--label-primary);
             border-radius: 22px;
             padding: 14px;
             box-shadow: var(--shadow-float);
             border: 0.5px solid var(--separator);
             z-index: 2500;
-            transition: top 0.35s var(--spring-snappy);
+            transition: top 0.35s var(--spring-snappy), opacity 0.25s ease;
+            opacity: 0;
+            pointer-events: none;
         }
         .spotlight-bar.active {
             top: max(16px, env(safe-area-inset-top));
+            opacity: 1;
+            pointer-events: auto;
         }
 
         .highlight-item {
@@ -794,6 +921,7 @@
         }
         .cc-tile {
             background: var(--bg-secondary);
+            color: var(--label-primary);
             border: 0.5px solid var(--separator);
             border-radius: var(--radius-lg);
             padding: 14px;
@@ -820,13 +948,14 @@
         /* --- HISTORY LIST ITEMS --- */
         .hist-row {
             background: var(--bg-secondary);
+            color: var(--label-primary);
             border-radius: var(--radius-md);
             padding: 12px 14px;
             margin-bottom: 8px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border: 1px solid transparent;
+            border: 1px solid var(--separator);
         }
         .hist-row.active-day {
             border-color: var(--ios-blue);
@@ -842,15 +971,27 @@
         }
         .cat-pill {
             background: var(--bg-secondary);
+            color: var(--label-primary);
             border: 1.5px solid var(--separator);
             border-radius: var(--radius-md);
             padding: 12px;
             text-align: left;
             cursor: pointer;
+            font-family: inherit;
         }
         .cat-pill.active {
             border-color: var(--ios-blue);
             background: var(--tint-blue);
+        }
+
+        .audit-copy-btn {
+            border: 0.5px solid var(--separator);
+            background: var(--bg-primary);
+            color: var(--label-primary);
+            padding: 6px 9px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
         }
 
         /* --- PROGRESS BAR & OVERLAY --- */
@@ -883,6 +1024,7 @@
 
         .note-urgent-item {
             background: var(--tint-orange);
+            color: var(--label-primary);
             border-left: 3px solid var(--ios-orange);
             padding: 10px 12px;
             border-radius: 10px;
@@ -905,13 +1047,26 @@
     </style>
 </head>
 <body>
+<script>
+    // Aplicar modo oscuro antes del primer renderizado para evitar destello blanco
+    (function() {
+        const saved = localStorage.getItem('goDarkMode');
+        const useDark = saved === '1' || (saved === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (useDark) {
+            document.body.classList.add('dark-mode');
+            const metaTheme = document.querySelector('meta[name="theme-color"]');
+            if (metaTheme) metaTheme.setAttribute('content', '#000000');
+        }
+    })();
+</script>
 
 <div id="progress-line" class="top-progress"></div>
 
 <!-- DYNAMIC ISLAND NOTIFIER -->
-<div id="dynamic-island" class="dynamic-island">
+<div id="dynamic-island" class="dynamic-island" role="status" aria-live="polite">
     <span id="di-icon">✅</span>
-    <span id="di-text">Guardado</span>
+    <span id="di-text" class="di-text-span">Guardado</span>
+    <button id="di-undo-btn" class="di-undo-btn" onclick="ejecutarUndo(event)">DESHACER</button>
 </div>
 
 <!-- HEADER & DATE RIBBON -->
@@ -919,12 +1074,12 @@
     <div class="header-top-row">
         <div class="brand-logo">
             <span>Go!</span>
-            <span class="brand-badge">v9.0</span>
+            <span class="brand-badge">v9.1</span>
+            <span id="offline-pill" class="offline-pill">Sin red</span>
         </div>
         <div class="header-actions">
             <button class="icon-pill-btn" onclick="toggleSearch()" aria-label="Buscar código">🔍</button>
             <button class="icon-pill-btn" onclick="toggleDarkMode()" id="theme-btn-top" aria-label="Cambiar tema">🌙</button>
-            <button class="icon-pill-btn" onclick="openControlCenter()" aria-label="Ajustes y herramientas">⚙️</button>
         </div>
     </div>
     <!-- Cinta Horizontal de Días y Semanas -->
@@ -943,34 +1098,45 @@
             <div class="bento-label">Casos</div>
             <div class="bento-val" id="stat-casos" style="color:var(--ios-blue);">0</div>
         </div>
-        <div class="bento-card clickable" onclick="mostrarDetalles()">
-            <div class="bento-label" id="bento-total-label">Total Sem. <span style="color:var(--ios-blue);">↗</span></div>
+        <div class="bento-card clickable tap-scale" onclick="toggleBentoMontoMode()" aria-label="Alternar entre Total Día y Total Semana">
+            <div class="bento-label" id="bento-total-label">Total Día ⇄</div>
             <div class="bento-val bento-money" id="stat-monto">S/ 0</div>
         </div>
     </section>
 
-    <!-- Tarjeta Plegable de Promedio Diario y Gráficos -->
+    <!-- Tarjeta Plegable de Promedio Diario, Meta Semanal y Gráficos -->
     <section class="perf-card" id="perf-card">
         <div class="perf-header" onclick="toggleAverageDetails()">
-            <div style="display:flex; align-items:center; gap:10px;">
-                <div class="perf-badge-icon">📈</div>
-                <div>
-                    <div style="font-size:13px; font-weight:700;">Promedio Diario</div>
-                    <div id="avg-target-text" style="font-size:11px; color:var(--label-secondary); font-weight:600;">Meta: S/. 0.00/día</div>
+            <div class="perf-header-top">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <div class="perf-badge-icon">📈</div>
+                    <div>
+                        <div style="font-size:13px; font-weight:700; color:var(--label-primary);">Promedio Diario</div>
+                        <div id="avg-target-text" style="font-size:11px; color:var(--label-secondary); font-weight:600;">Meta: S/. 0.00/día</div>
+                    </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span id="stat-promedio" style="font-size:18px; font-weight:800; color:var(--label-primary); font-variant-numeric:tabular-nums;">S/. 0.00</span>
+                    <span id="perf-chevron" style="font-size:12px; color:var(--label-secondary); transition:transform 0.3s;">▼</span>
                 </div>
             </div>
-            <div style="display:flex; align-items:center; gap:8px;">
-                <span id="stat-promedio" style="font-size:18px; font-weight:800; font-variant-numeric:tabular-nums;">S/. 0.00</span>
-                <span id="perf-chevron" style="font-size:12px; color:var(--label-secondary); transition:transform 0.3s;">▼</span>
+            <div class="goal-progress-wrap">
+                <div class="goal-progress-track">
+                    <div class="goal-progress-fill" id="goal-progress-fill"></div>
+                </div>
+                <div class="goal-progress-meta">
+                    <span id="goal-progress-left">Semana: S/. 0.00 / S/. 500</span>
+                    <span id="goal-progress-right">0%</span>
+                </div>
             </div>
         </div>
         <div class="average-details-wrapper" id="average-details-wrapper">
             <div class="average-details">
                 <div class="average-details-inner">
                     <div style="font-size:12px; font-weight:700; color:var(--label-secondary); margin-bottom:6px;">RENDIMIENTO SEMANAL</div>
-                    <div style="height:95px; margin-bottom:14px;"><canvas id="historyChart"></canvas></div>
+                    <div style="height:105px; margin-bottom:14px;"><canvas id="historyChart"></canvas></div>
                     <div style="font-size:12px; font-weight:700; color:var(--label-secondary); margin-bottom:6px;">DISTRIBUCIÓN POR DÍA</div>
-                    <div style="height:95px;"><canvas id="detailsChart"></canvas></div>
+                    <div style="height:105px;"><canvas id="detailsChart"></canvas></div>
                     <div id="urgent-notes-container" style="margin-top:10px;"></div>
                 </div>
             </div>
@@ -979,7 +1145,7 @@
 
     <!-- Alerta de Duplicados -->
     <div id="duplicate-banner" class="duplicate-banner" style="display:none;" onclick="eliminarRepetidos()">
-        <span>⚠️ Hay códigos repetidos en este día</span>
+        <span id="duplicate-banner-text">⚠️ Hay códigos repetidos en este día</span>
         <span style="text-decoration:underline;">LIMPIAR</span>
     </div>
 
@@ -1017,24 +1183,25 @@
         <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
         <span>Resumen</span>
     </button>
-    <button class="tab-item" onclick="abrirAccesoExcelDirecto()" aria-label="Auditoría Excel">
-        <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-        <span>Excel</span>
+    <button class="tab-item" onclick="openControlCenter()" aria-label="Configuración">
+        <svg viewBox="0 0 24 24"><path d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z"/></svg>
+        <span>Ajustes</span>
     </button>
 </nav>
 
 <!-- SPOTLIGHT SEARCH -->
-<div class="ios-backdrop" id="search-overlay" onclick="toggleSearch()"></div>
+<div class="ios-backdrop" id="search-overlay"></div>
 <div class="spotlight-bar" id="floating-search-bar">
-    <div style="display:flex; align-items:center; gap:10px; background:var(--bg-primary); padding:10px 14px; border-radius:14px;">
+    <div style="display:flex; align-items:center; gap:8px; background:var(--bg-primary); padding:10px 12px; border-radius:14px; border:0.5px solid var(--separator);">
         <span>🔍</span>
-        <input type="text" id="global-search" placeholder="Buscar código en toda la semana..." style="flex:1; border:none; background:transparent; color:var(--label-primary); font-size:15px; outline:none;" onkeyup="handleGlobalSearch(event)">
-        <button onclick="toggleSearch()" style="border:none; background:none; color:var(--ios-blue); font-weight:700; font-size:13px; cursor:pointer;">Cerrar</button>
+        <input type="text" id="global-search" placeholder="Buscar código, nota o etiqueta..." style="flex:1; border:none; background:transparent; color:var(--label-primary); font-size:15px; outline:none;" oninput="handleGlobalSearch(event)">
+        <button id="search-clear-btn" onclick="clearGlobalSearch()" style="display:none; border:none; background:var(--bg-tertiary); color:var(--label-secondary); width:22px; height:22px; border-radius:50%; font-size:12px; font-weight:700; cursor:pointer; align-items:center; justify-content:center;" aria-label="Limpiar búsqueda">✕</button>
+        <button onclick="closeSearch()" style="border:none; background:none; color:var(--ios-blue); font-weight:700; font-size:13px; cursor:pointer;">Cerrar</button>
     </div>
     <div id="search-results" style="max-height:260px; overflow-y:auto; margin-top:8px; display:none;"></div>
 </div>
 
-<!-- SHEET 1: INGRESO MANUAL -->
+<!-- SHEET 1: INGRESO MANUAL (SOLO MÚLTIPLE) -->
 <div class="ios-backdrop" id="manual-overlay" onclick="toggleManualSheet()"></div>
 <div class="ios-sheet" id="manual-sheet">
     <div class="sheet-grabber"></div>
@@ -1042,12 +1209,9 @@
         <h3 class="sheet-title">Ingreso Manual</h3>
         <button onclick="toggleManualSheet()" style="border:none; background:none; color:var(--ios-blue); font-weight:700; font-size:15px; cursor:pointer;">Listo</button>
     </div>
-    <textarea id="manualInput" class="ios-input" placeholder="Pega los códigos aquí (uno por línea). Agrega 'C' al final para marcar como CASO (ej: 12345678C)..." style="height:140px; font-family:monospace; resize:none; margin-bottom:14px;"></textarea>
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
-        <button class="ios-btn gray" onclick="document.getElementById('manual-cam').click()">📷 Foto Cámara</button>
-        <button class="ios-btn gray" onclick="document.getElementById('manual-gallery').click()">🖼️ Galería</button>
-    </div>
-    <button class="ios-btn primary" onclick="procesarIngresoManual()">Revisar y Agregar</button>
+    <div style="font-size:11px; font-weight:700; color:var(--label-secondary); margin-bottom:6px; text-transform:uppercase; letter-spacing:0.3px;">Pega varios códigos</div>
+    <textarea id="manualInput" class="ios-input" placeholder="Uno por línea. Agrega 'C' al final para marcar como CASO (ej: 12345678C)..." style="height:150px; font-family:monospace; resize:none; margin-bottom:12px;" oninput="actualizarContadorManual()"></textarea>
+    <button id="btn-manual-bulk" class="ios-btn primary" onclick="procesarIngresoManual()">Revisar y Agregar</button>
 </div>
 
 <!-- SHEET 2: REVISIÓN DE CÓDIGOS MANUALES -->
@@ -1076,7 +1240,10 @@
         <button class="ios-btn primary" style="padding:10px; font-size:13px;" onclick="verResumenSeleccionado()">📊 Consolidar</button>
     </div>
     <div id="lista-historial" style="flex:1; overflow-y:auto; margin-bottom:12px;"></div>
-    <button class="ios-btn gray" style="color:var(--ios-green);" onclick="descargarTxtProfesional()">📄 Exportar Reporte TXT</button>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        <button class="ios-btn gray" style="padding:11px 6px; font-size:13px; color:var(--ios-green);" onclick="descargarTxtProfesional()">📄 Exportar TXT</button>
+        <button class="ios-btn gray" style="padding:11px 6px; font-size:13px; color:var(--ios-blue);" onclick="exportarExcelReporte()">📗 Exportar Excel</button>
+    </div>
 </div>
 
 <!-- SHEET 4: CENTRO DE CONTROL (AJUSTES Y HERRAMIENTAS) -->
@@ -1089,32 +1256,32 @@
     </div>
     <div style="overflow-y:auto; flex:1;">
         <div class="cc-grid">
-            <div class="cc-tile tap-scale" onclick="cambiarPrecio()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="cambiarPrecio()">
                 <span class="cc-tile-icon">💵</span>
                 <span class="cc-tile-title">Precio Base</span>
                 <span class="cc-tile-sub" id="lbl-precio-base">S/. 5.00</span>
             </div>
-            <div class="cc-tile tap-scale" onclick="cambiarMeta()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="cambiarMeta()">
                 <span class="cc-tile-icon">🎯</span>
                 <span class="cc-tile-title">Meta Semanal</span>
                 <span class="cc-tile-sub" id="lbl-meta-base">S/. 500</span>
             </div>
-            <div class="cc-tile tap-scale" onclick="openSuffixModal()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="openSuffixModal()">
                 <span class="cc-tile-icon">📍</span>
                 <span class="cc-tile-title">Distrito Manual</span>
                 <span class="cc-tile-sub" id="cc-suffix-lbl">Miraflores</span>
             </div>
-            <div class="cc-tile tap-scale" onclick="abrirArchivados()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="abrirArchivados()">
                 <span class="cc-tile-icon">📦</span>
                 <span class="cc-tile-title">Domingos (48h)</span>
                 <span class="cc-tile-sub">Ver archivo</span>
             </div>
-            <div class="cc-tile tap-scale" onclick="exportarBackupLocal()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="exportarBackupLocal()">
                 <span class="cc-tile-icon">💾</span>
                 <span class="cc-tile-title">Guardar Backup</span>
-                <span class="cc-tile-sub">Respaldo JSON</span>
+                <span class="cc-tile-sub">Respaldo completo</span>
             </div>
-            <div class="cc-tile tap-scale" onclick="document.getElementById('import-backup-file').click()">
+            <div class="cc-tile tap-scale" role="button" tabindex="0" onclick="document.getElementById('import-backup-file').click()">
                 <span class="cc-tile-icon">📂</span>
                 <span class="cc-tile-title">Restaurar Backup</span>
                 <span class="cc-tile-sub">Cargar JSON</span>
@@ -1147,7 +1314,7 @@
         <div id="audit-btn-top"></div>
         <div id="audit-financial-summary"></div>
         <div id="audit-comparison-details"></div>
-        <input type="text" id="audit-search-input" class="ios-input" placeholder="🔍 Filtrar planilla Excel..." style="margin:14px 0;" onkeyup="filterAuditTable()">
+        <input type="text" id="audit-search-input" class="ios-input" placeholder="🔍 Filtrar planilla Excel..." style="margin:14px 0;" oninput="filterAuditTable()">
         <div id="audit-results-container"></div>
     </div>
 </div>
@@ -1172,15 +1339,26 @@
             <button onclick="closeEditModal()" style="border:none; background:none; font-size:20px; color:var(--label-secondary); cursor:pointer;">✕</button>
         </div>
         <label style="font-size:11px; font-weight:700; color:var(--label-secondary); display:block; margin-bottom:4px;">CÓDIGO</label>
-        <input type="number" id="edit-codigo" class="ios-input" style="font-family:monospace; font-size:19px; text-align:center; margin-bottom:12px;">
+        <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <input type="text" inputmode="numeric" id="edit-codigo" class="ios-input" style="font-family:monospace; font-size:19px; text-align:center; flex:1;">
+            <button class="ios-btn gray" style="width:auto; padding:0 14px; font-size:16px;" onclick="copiarDesdeEdicion()" aria-label="Copiar código">📋</button>
+        </div>
         
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px;">
             <button id="edit-btn-pedido" class="ios-btn gray" style="padding:10px;" onclick="setEditTipo('PEDIDO')">PEDIDO</button>
             <button id="edit-btn-caso" class="ios-btn gray" style="padding:10px;" onclick="setEditTipo('CASO')">CASO</button>
         </div>
         
-        <label style="font-size:11px; font-weight:700; color:var(--label-secondary); display:block; margin-bottom:4px;">PRECIO PERSONALIZADO (S/.)</label>
-        <input type="number" id="edit-precio" class="ios-input" placeholder="Dejar vacío para base" style="margin-bottom:12px;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px;">
+            <div>
+                <label style="font-size:11px; font-weight:700; color:var(--label-secondary); display:block; margin-bottom:4px;">PRECIO (S/.)</label>
+                <input type="number" step="0.01" inputmode="decimal" id="edit-precio" class="ios-input" placeholder="Base" style="padding:12px;">
+            </div>
+            <div>
+                <label style="font-size:11px; font-weight:700; color:var(--label-secondary); display:block; margin-bottom:4px;">MOVER A FECHA</label>
+                <input type="date" id="edit-fecha" class="ios-input" style="padding:11px 8px; font-size:13px;">
+            </div>
+        </div>
         
         <label style="font-size:11px; font-weight:700; color:var(--label-secondary); display:block; margin-bottom:4px;">NOTA / OBSERVACIÓN</label>
         <textarea id="edit-nota" class="ios-input" placeholder="Ej. Dirección o incidencia..." style="height:68px; resize:none; margin-bottom:14px;"></textarea>
@@ -1197,7 +1375,7 @@
             <button onclick="closeDayEditModal()" style="border:none; background:none; font-size:20px; color:var(--label-secondary); cursor:pointer;">✕</button>
         </div>
         <p style="font-size:12px; color:var(--label-secondary); margin:0 0 12px 0;">Aplica un precio o etiqueta a todos los registros de este día.</p>
-        <input type="number" id="day-edit-precio" class="ios-input" placeholder="Nuevo Precio (S/.)" style="margin-bottom:10px;">
+        <input type="number" step="0.01" inputmode="decimal" id="day-edit-precio" class="ios-input" placeholder="Nuevo Precio (S/.)" style="margin-bottom:10px;">
         <input type="text" id="day-edit-nota" class="ios-input" placeholder="Etiqueta (Ej. Zona Sur)" style="margin-bottom:14px;">
         <button class="ios-btn primary" onclick="guardarEdicionDia()" style="margin-bottom:8px;">Aplicar a Todos</button>
         <button id="btn-revert-day" class="ios-btn red" onclick="revertirEdicionDia()" style="display:none;">↩️ Deshacer Cambio</button>
@@ -1250,8 +1428,6 @@
 </div>
 
 <!-- INPUTS OCULTOS -->
-<input type="file" id="manual-cam" accept="image/*" capture="environment" style="display:none">
-<input type="file" id="manual-gallery" accept="image/*" style="display:none">
 <input type="file" id="excel-audit-input" accept=".xlsx, .xls" multiple style="display:none" onchange="procesarComparacionExcel(this)">
 <input type="file" id="import-backup-file" accept=".json" style="display:none" onchange="importarBackupLocal(this)">
 
@@ -1331,21 +1507,53 @@
         });
     }
 
-    // Dynamic Island Notification Controller
+    // Utilidad de escape HTML para evitar XSS / DOM roto en notas y etiquetas
+    function escapeHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    // Dynamic Island Notification Controller (con soporte de Deshacer)
     let diTimeout = null;
-    function showDynamicIsland(text, icon = "✅", duration = 2200) {
+    let diUndoCallback = null;
+    function showDynamicIsland(text, icon = "✅", duration = 2200, undoFn = null) {
         const di = document.getElementById('dynamic-island');
+        const undoBtn = document.getElementById('di-undo-btn');
         document.getElementById('di-icon').innerText = icon;
         document.getElementById('di-text').innerText = text;
+        diUndoCallback = typeof undoFn === 'function' ? undoFn : null;
+        if (diUndoCallback) {
+            undoBtn.classList.add('show');
+        } else {
+            undoBtn.classList.remove('show');
+        }
         di.classList.add('show');
         clearTimeout(diTimeout);
         diTimeout = setTimeout(() => {
             di.classList.remove('show');
+            diUndoCallback = null;
+            undoBtn.classList.remove('show');
         }, duration);
     }
 
+    window.ejecutarUndo = function(e) {
+        if (e) e.stopPropagation();
+        if (typeof diUndoCallback === 'function') {
+            const fn = diUndoCallback;
+            diUndoCallback = null;
+            clearTimeout(diTimeout);
+            document.getElementById('dynamic-island').classList.remove('show');
+            document.getElementById('di-undo-btn').classList.remove('show');
+            fn();
+        }
+    };
+
     // =========================================================
-    // 2. PWA NATIVO ANDROID FULLSCREEN + SERVICE WORKER OFFLINE
+    // 2. PWA NATIVO FULLSCREEN + SERVICE WORKER OFFLINE
     // =========================================================
     function generarIconoPNG(size) {
         const canvas = document.createElement('canvas');
@@ -1353,14 +1561,12 @@
         canvas.height = size;
         const ctx = canvas.getContext('2d');
 
-        // Fondo degradado estilo iOS/Android
         const grad = ctx.createLinearGradient(0, 0, size, size);
         grad.addColorStop(0, '#007aff');
         grad.addColorStop(1, '#5856d6');
         ctx.fillStyle = grad;
         ctx.fillRect(0, 0, size, size);
 
-        // Marco de escáner sutil
         const pad = size * 0.16;
         const len = size * 0.12;
         ctx.strokeStyle = 'rgba(255, 255, 255, 0.78)';
@@ -1374,7 +1580,6 @@
         ctx.moveTo(pad + len, size - pad); ctx.lineTo(pad, size - pad); ctx.lineTo(pad, size - pad - len);
         ctx.stroke();
 
-        // Texto GO! centrado
         ctx.fillStyle = '#ffffff';
         ctx.font = `900 ${Math.round(size * 0.36)}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`;
         ctx.textAlign = 'center';
@@ -1405,10 +1610,9 @@
     };
     document.getElementById('manifest-link').href = URL.createObjectURL(new Blob([JSON.stringify(manifestJson)], {type: 'application/manifest+json'}));
 
-    // Service Worker con caché persistente para App, Librerías y Modelos OCR (Tesseract)
     const currentUrl = location.href.split('#')[0].split('?')[0];
     const swCode = `
-        const CACHE_NAME = 'go-scanner-v9-offline-full';
+        const CACHE_NAME = 'go-scanner-v91-offline';
         const CORE_ASSETS = [
             '${currentUrl}',
             'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js',
@@ -1417,7 +1621,11 @@
         ];
         self.addEventListener('install', e => {
             self.skipWaiting();
-            e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(CORE_ASSETS)));
+            e.waitUntil(
+                caches.open(CACHE_NAME).then(c =>
+                    Promise.allSettled(CORE_ASSETS.map(url => c.add(url)))
+                )
+            );
         });
         self.addEventListener('activate', e => {
             e.waitUntil(caches.keys().then(keys => Promise.all(keys.map(k => k !== CACHE_NAME && caches.delete(k)))));
@@ -1439,44 +1647,49 @@
             );
         });
     `;
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register(URL.createObjectURL(new Blob([swCode], {type: 'application/javascript'}))).catch(console.error);
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        try {
+            navigator.serviceWorker.register(URL.createObjectURL(new Blob([swCode], {type: 'application/javascript'}))).catch(() => {});
+        } catch (e) {}
     }
 
     // =========================================================
     // 3. MOTOR DE AUDIO HÁPTICO Y ESTADO GLOBAL
     // =========================================================
     const AudioContext = window.AudioContext || window.webkitAudioContext;
-    const audioCtx = new AudioContext();
+    const audioCtx = AudioContext ? new AudioContext() : null;
 
     function playSound(type) {
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        const osc = audioCtx.createOscillator();
-        const gainNode = audioCtx.createGain();
-        osc.connect(gainNode);
-        gainNode.connect(audioCtx.destination);
-        const now = audioCtx.currentTime;
-        
-        if (type === 'success') {
-            osc.frequency.setValueAtTime(880, now);
-            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.09);
-            osc.start(); osc.stop(now + 0.09);
-        } else if (type === 'error') {
-            osc.type = 'sawtooth';
-            osc.frequency.setValueAtTime(160, now);
-            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.25);
-            osc.start(); osc.stop(now + 0.25);
-            if (navigator.vibrate) navigator.vibrate([40, 40, 40]);
-        } else if (type === 'click') {
-            osc.frequency.setValueAtTime(420, now);
-            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.04);
-            osc.start(); osc.stop(now + 0.04);
-            if (navigator.vibrate) navigator.vibrate(12);
-        } else if (type === 'delete') {
-            osc.frequency.setValueAtTime(210, now);
-            gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.16);
-            osc.start(); osc.stop(now + 0.16);
-        }
+        if (!audioCtx) return;
+        try {
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            osc.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            const now = audioCtx.currentTime;
+            
+            if (type === 'success') {
+                osc.frequency.setValueAtTime(880, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.09);
+                osc.start(); osc.stop(now + 0.09);
+            } else if (type === 'error') {
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(160, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.25);
+                osc.start(); osc.stop(now + 0.25);
+                if (navigator.vibrate) navigator.vibrate([40, 40, 40]);
+            } else if (type === 'click') {
+                osc.frequency.setValueAtTime(420, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.04);
+                osc.start(); osc.stop(now + 0.04);
+                if (navigator.vibrate) navigator.vibrate(12);
+            } else if (type === 'delete') {
+                osc.frequency.setValueAtTime(210, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, now + 0.16);
+                osc.start(); osc.stop(now + 0.16);
+            }
+        } catch (e) {}
     }
 
     let dbRutas = {};
@@ -1540,15 +1753,33 @@
         } catch (e) {}
     }
 
+    let bentoMontoMode = localStorage.getItem('goBentoMode') === 'week' ? 'week' : 'day';
+
+    function updateOfflineBadge() {
+        const pill = document.getElementById('offline-pill');
+        if (!pill) return;
+        if (navigator.onLine) pill.classList.remove('show');
+        else pill.classList.add('show');
+    }
+
+    window.toggleBentoMontoMode = function() {
+        bentoMontoMode = bentoMontoMode === 'day' ? 'week' : 'day';
+        localStorage.setItem('goBentoMode', bentoMontoMode);
+        playSound('click');
+        renderizarTodo(false);
+    };
+
     // =========================================================
     // 4. INICIALIZACIÓN Y GESTOS TÁCTILES (120 FPS)
     // =========================================================
     document.addEventListener('DOMContentLoaded', () => {
-        if (localStorage.getItem('goDarkMode') === '1') {
-            document.body.classList.add('dark-mode');
-            document.getElementById('theme-btn-top').innerText = '☀️';
-            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
-        }
+        const isDarkInit = document.body.classList.contains('dark-mode');
+        document.getElementById('theme-btn-top').innerText = isDarkInit ? '☀️' : '🌙';
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', isDarkInit ? '#000000' : '#f2f2f7');
+
+        updateOfflineBadge();
+        window.addEventListener('online', () => { updateOfflineBadge(); showDynamicIsland("Conexión restaurada", "📶"); });
+        window.addEventListener('offline', () => { updateOfflineBadge(); showDynamicIsland("Modo sin conexión", "📡"); });
 
         initIDBBackup();
         purgarArchivoDomingo();
@@ -1569,16 +1800,18 @@
             }
         }
 
-        // Gesto Swipe Horizontal en Viewport para cambiar de día dentro de la semana activa
+        // Gesto Swipe Horizontal en Viewport para cambiar de día
         const listArea = document.getElementById('main-list-area');
-        let swipeStartX = 0, swipeStartY = 0;
+        let swipeStartX = 0, swipeStartY = 0, swipeBlocked = false;
 
         listArea.addEventListener('touchstart', e => {
             swipeStartX = e.changedTouches[0].screenX;
             swipeStartY = e.changedTouches[0].screenY;
+            swipeBlocked = Boolean(e.target.closest('canvas, input, textarea, button, .segmented-control'));
         }, {passive: true});
 
         listArea.addEventListener('touchend', e => {
+            if (swipeBlocked) return;
             const diffX = e.changedTouches[0].screenX - swipeStartX;
             const diffY = e.changedTouches[0].screenY - swipeStartY;
             if (Math.abs(diffX) > 75 && Math.abs(diffX) > Math.abs(diffY) * 1.6) {
@@ -1591,6 +1824,33 @@
                 }
             }
         }, {passive: true});
+
+        // Cierre del buscador con toque, clic o cualquier gesto fuera de la ventana
+        const searchOverlay = document.getElementById('search-overlay');
+        let sTouchY = 0;
+        searchOverlay.addEventListener('click', (e) => {
+            e.preventDefault();
+            closeSearch();
+        });
+        searchOverlay.addEventListener('touchstart', (e) => {
+            sTouchY = e.changedTouches[0].screenY;
+            document.getElementById('global-search').blur();
+        }, { passive: true });
+        searchOverlay.addEventListener('touchend', (e) => {
+            closeSearch();
+        }, { passive: true });
+        searchOverlay.addEventListener('touchmove', (e) => {
+            if (Math.abs(e.changedTouches[0].screenY - sTouchY) > 12) {
+                closeSearch();
+            }
+        }, { passive: true });
+
+        // Soporte tecla Escape para cerrar buscador
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && document.getElementById('floating-search-bar').classList.contains('active')) {
+                closeSearch();
+            }
+        });
     });
 
     function getAllWeeks() {
@@ -1668,13 +1928,9 @@
     function renderDateRibbon() {
         const ribbon = document.getElementById('date-ribbon');
         const allWeeks = getAllWeeks();
-        if (!allWeeks.includes(semanaActiva)) {
-            semanaActiva = getLunesSemanaActual();
-        }
+        if (!allWeeks.includes(semanaActiva)) semanaActiva = getLunesSemanaActual();
         const dates = getDatesForWeek(semanaActiva);
-        if (!dates.includes(fechaSeleccionada)) {
-            fechaSeleccionada = dates[dates.length - 1];
-        }
+        if (!dates.includes(fechaSeleccionada)) fechaSeleccionada = dates[dates.length - 1];
 
         let html = '';
         if (allWeeks.length > 1) {
@@ -1682,7 +1938,7 @@
                 const isWActive = w === semanaActiva;
                 const isPast = w < getLunesSemanaActual();
                 html += `
-                    <button class="date-pill ${isWActive ? 'active' : ''}" onclick="seleccionarSemanaRibbon('${w}')" style="${!isWActive && isPast ? 'border-color:var(--ios-orange); color:var(--ios-orange);' : ''}">
+                    <button class="date-pill ${isWActive ? 'active' : (isPast ? 'past-week' : '')}" onclick="seleccionarSemanaRibbon('${w}')">
                         <span>📅 ${formatearSemanaShort(w)}</span>
                     </button>
                 `;
@@ -1734,14 +1990,14 @@
         
         document.getElementById('list-heading-title').innerText = `Registros • ${formatearFecha(fechaSeleccionada)}`;
         
-        let p = 0, c = 0, mDia = 0, hayRepetidos = false;
+        let p = 0, c = 0, mDia = 0, dupCount = 0;
         rutas.forEach(r => {
             if(!r.esRepetido) {
                 let precio = r.precioEspecial ? parseFloat(r.precioEspecial) : precioPorPedido;
                 if(r.tipo === 'CASO') c++; else p++;
                 mDia += precio;
             } else {
-                hayRepetidos = true;
+                dupCount++;
             }
         });
 
@@ -1759,26 +2015,39 @@
 
         document.getElementById('stat-pedidos').innerText = p;
         document.getElementById('stat-casos').innerText = c;
-        document.getElementById('bento-total-label').innerHTML = `${semanaActiva < getLunesSemanaActual() ? 'Sem. Ant.' : 'Total Sem.'} <span style="color:var(--ios-blue);">↗</span>`;
-        document.getElementById('stat-monto').innerText = `S/ ${Math.round(mSemana)}`;
-        document.getElementById('duplicate-banner').style.display = hayRepetidos ? 'flex' : 'none';
+        if (bentoMontoMode === 'week') {
+            document.getElementById('bento-total-label').innerText = 'Total Sem. ⇄';
+            document.getElementById('stat-monto').innerText = `S/ ${Math.round(mSemana)}`;
+        } else {
+            document.getElementById('bento-total-label').innerText = 'Total Día ⇄';
+            document.getElementById('stat-monto').innerText = `S/ ${Math.round(mDia)}`;
+        }
+
+        const pctMeta = metaSemanal > 0 ? Math.min(100, Math.round((mSemana / metaSemanal) * 100)) : 0;
+        const faltaMeta = Math.max(0, metaSemanal - mSemana);
+        document.getElementById('goal-progress-fill').style.width = `${pctMeta}%`;
+        document.getElementById('goal-progress-left').innerText = `Semana: S/. ${mSemana.toFixed(0)} / S/. ${metaSemanal.toFixed(0)}`;
+        document.getElementById('goal-progress-right').innerText = faltaMeta <= 0 ? `¡Meta! (${pctMeta}%)` : `Faltan S/. ${faltaMeta.toFixed(0)} (${pctMeta}%)`;
+
+        const dupBanner = document.getElementById('duplicate-banner');
+        dupBanner.style.display = dupCount > 0 ? 'flex' : 'none';
+        document.getElementById('duplicate-banner-text').innerText = `⚠️ ${dupCount} ${dupCount === 1 ? 'código repetido' : 'códigos repetidos'} hoy`;
 
         const rutasFiltradas = rutas.filter(r => filtroActivo === 'ALL' || r.tipo === filtroActivo);
 
         if (rutasFiltradas.length === 0) {
             contenedor.innerHTML = `
                 <div style="text-align:center; padding:48px 20px; color:var(--label-secondary);">
-                    <div style="font-size:44px; margin-bottom:10px; opacity:0.8;">📷</div>
+                    <div style="font-size:44px; margin-bottom:10px; opacity:0.85;">📷</div>
                     <div style="font-size:15px; font-weight:700; color:var(--label-primary); margin-bottom:4px;">Sin registros aquí</div>
-                    <div style="font-size:13px;">Toca el botón central para escanear guías</div>
+                    <div style="font-size:13px;">Toca el botón central para escanear o usa Manual</div>
                 </div>`;
         } else {
             contenedor.innerHTML = "";
-            rutasFiltradas.forEach((r, idx) => {
+            rutasFiltradas.forEach((r) => {
                 const realIdx = rutas.indexOf(r);
                 const div = document.createElement('div');
                 div.className = `record-card ${r.esRepetido ? 'repetido' : ''}`;
-                div.style.animationDelay = `${Math.min(idx * 0.025, 0.25)}s`;
                 div.setAttribute('data-id', r.id);
                 
                 div.ontouchstart = (e) => { div.classList.add('pressing'); startPress(e, r.id); };
@@ -1793,16 +2062,18 @@
                 let tipoBadge = r.tipo === 'CASO' ? 'caso' : 'pedido';
                 let precioMos = r.precioEspecial ? parseFloat(r.precioEspecial).toFixed(2) : precioPorPedido.toFixed(2);
                 let manualTag = r.esManual ? `<span class="ios-tag manual">✏️ Manual</span>` : '';
-                let notaMasivaTag = r.notaMasiva ? `<span class="ios-tag" style="background:var(--tint-orange); color:var(--ios-orange);">${r.notaMasiva}</span>` : '';
-                let noteHtml = r.nota ? `<div style="font-size:12px; color:var(--label-secondary); margin-top:4px; display:flex; align-items:center; gap:4px;"><span>📝</span><span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:190px;">${r.nota}</span></div>` : '';
+                let dupTag = r.esRepetido ? `<span class="ios-tag" style="background:var(--tint-red); color:var(--ios-red);">DUP</span>` : '';
+                let notaMasivaTag = r.notaMasiva ? `<span class="ios-tag" style="background:var(--tint-orange); color:var(--ios-orange);">${escapeHtml(r.notaMasiva)}</span>` : '';
+                let noteHtml = r.nota ? `<div style="font-size:12px; color:var(--label-secondary); margin-top:4px; display:flex; align-items:center; gap:4px;"><span>📝</span><span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:190px;">${escapeHtml(r.nota)}</span></div>` : '';
 
                 div.innerHTML = `
                     <div style="display:flex; align-items:center; gap:12px; flex:1; min-width:0;">
                         <div class="rec-index">${realIdx + 1}</div>
                         <div style="min-width:0; flex:1;">
-                            <div class="rec-code">${r.numero}</div>
+                            <div class="rec-code">${escapeHtml(r.numero)}</div>
                             <div style="display:flex; align-items:center; gap:6px; margin-top:4px; flex-wrap:wrap;">
-                                <span class="ios-tag ${tipoBadge}">${r.tipo}</span>
+                                <span class="ios-tag ${tipoBadge}">${escapeHtml(r.tipo)}</span>
+                                ${dupTag}
                                 ${manualTag}
                                 ${notaMasivaTag}
                             </div>
@@ -1837,15 +2108,16 @@
     // 6. NAVEGACIÓN DE SHEETS Y CONTROL CENTER
     // =========================================================
     window.toggleDarkMode = function() {
-        document.body.classList.toggle('dark-mode');
-        const isDark = document.body.classList.contains('dark-mode');
+        const isDark = document.body.classList.toggle('dark-mode');
         localStorage.setItem('goDarkMode', isDark ? '1' : '0');
         document.getElementById('theme-btn-top').innerText = isDark ? '☀️' : '🌙';
         document.querySelector('meta[name="theme-color"]').setAttribute('content', isDark ? '#000000' : '#f2f2f7');
         playSound('click');
-        if (document.getElementById('average-details-wrapper').classList.contains('open')) {
-            renderAverageCharts();
-        }
+        requestAnimationFrame(() => {
+            if (document.getElementById('average-details-wrapper').classList.contains('open')) {
+                renderAverageCharts();
+            }
+        });
     };
 
     function openControlCenter() {
@@ -1958,50 +2230,7 @@
     }
 
     // =========================================================
-    // 7. ACCESO DIRECTO A EXCEL (AISLADO POR SEMANA)
-    // =========================================================
-    window.abrirAccesoExcelDirecto = function() {
-        playSound('click');
-        const allWeeks = getAllWeeks();
-        let targetWeek = semanaActiva;
-        if (allWeeks.length > 1 && semanaActiva === getLunesSemanaActual()) {
-            targetWeek = allWeeks[0];
-            semanaActiva = targetWeek;
-            const wDates = getDatesForWeek(targetWeek);
-            fechaSeleccionada = wDates[wDates.length - 1];
-            renderizarTodo();
-            showDynamicIsland("Auditando Semana Anterior", "📅", 2600);
-        }
-
-        prepararDatosComparacionSemana(targetWeek);
-        if (dbExcels.length > 0) {
-            ejecutarAuditoria();
-        } else {
-            document.getElementById('excel-audit-input').click();
-        }
-    };
-
-    function prepararDatosComparacionSemana(weekMonday) {
-        semanaAuditada = weekMonday;
-        datosComparacion = [];
-        getDatesForWeek(weekMonday).forEach(f => {
-            (dbRutas[f] || []).forEach(r => {
-                if (!r.esRepetido) {
-                    let precio = r.precioEspecial ? parseFloat(r.precioEspecial) : precioPorPedido;
-                    datosComparacion.push({
-                        codigo: r.numero,
-                        precio: precio.toFixed(2),
-                        esManual: r.esManual,
-                        tipo: r.tipo,
-                        fecha: formatearFecha(f)
-                    });
-                }
-            });
-        });
-    }
-
-    // =========================================================
-    // 8. CRUD DE REGISTROS Y EDICIÓN LONG-PRESS
+    // 7. CRUD DE REGISTROS Y EDICIÓN LONG-PRESS
     // =========================================================
     function guardarRuta(numero, tipo, fechaUsar, precioEsp = null, esManual = false) {
         if (!dbRutas[fechaUsar]) dbRutas[fechaUsar] = [];
@@ -2032,12 +2261,31 @@
         actualizarStorage(true);
     }
 
-    async function eliminarRuta(id) {
-        if(await showCustomConfirm("¿Eliminar permanentemente este registro?", "Eliminar Registro", "🗑️")) {
-            playSound('delete');
-            dbRutas[fechaSeleccionada] = dbRutas[fechaSeleccionada].filter(r => r.id !== id);
+    let lastDeletedRecord = null;
+    function eliminarRuta(id) {
+        const list = dbRutas[fechaSeleccionada] || [];
+        const idx = list.findIndex(r => r.id === id);
+        if (idx === -1) return;
+        const removed = JSON.parse(JSON.stringify(list[idx]));
+        const removedDate = fechaSeleccionada;
+        lastDeletedRecord = { item: removed, date: removedDate, index: idx };
+
+        playSound('delete');
+        dbRutas[removedDate] = list.filter(r => r.id !== id);
+        if (dbRutas[removedDate].length === 0) delete dbRutas[removedDate];
+        actualizarStorage(false);
+
+        showDynamicIsland(`Eliminado: ${removed.numero}`, "🗑️", 4600, () => {
+            if (!lastDeletedRecord) return;
+            const { item, date, index } = lastDeletedRecord;
+            if (!dbRutas[date]) dbRutas[date] = [];
+            const insertAt = Math.min(index, dbRutas[date].length);
+            dbRutas[date].splice(insertAt, 0, item);
+            lastDeletedRecord = null;
+            playSound('success');
             actualizarStorage(false);
-        }
+            showDynamicIsland("Registro restaurado", "↩️");
+        });
     }
 
     async function eliminarRepetidos() {
@@ -2098,6 +2346,11 @@
         document.getElementById('edit-btn-caso').className = tipo === 'CASO' ? 'ios-btn primary' : 'ios-btn gray';
     }
 
+    window.copiarDesdeEdicion = function() {
+        const cod = document.getElementById('edit-codigo').value.trim();
+        if (cod) copyTextSafe(cod, `Copiado: ${cod}`);
+    };
+
     function openEditModal(id) {
         if(document.getElementById('edit-overlay').classList.contains('active')) return;
         playSound('click');
@@ -2109,6 +2362,7 @@
         document.getElementById('edit-codigo').value = item.numero;
         setEditTipo(item.tipo);
         document.getElementById('edit-precio').value = item.precioEspecial || '';
+        document.getElementById('edit-fecha').value = fechaSeleccionada;
         document.getElementById('edit-nota').value = item.nota || '';
         document.getElementById('edit-overlay').classList.add('active');
     }
@@ -2122,18 +2376,34 @@
         const codInput = document.getElementById('edit-codigo').value.trim();
         const preInput = document.getElementById('edit-precio').value.trim();
         const notInput = document.getElementById('edit-nota').value.trim();
+        const targetFecha = document.getElementById('edit-fecha').value || fechaSeleccionada;
         if(!codInput) return await showCustomAlert("El código no puede estar vacío.", "Campo Requerido", "⚠️");
 
-        const rutas = dbRutas[fechaSeleccionada];
+        const rutas = dbRutas[fechaSeleccionada] || [];
         const idx = rutas.findIndex(r => r.id === currentEditingId);
         if(idx > -1) {
-            if(rutas[idx].numero !== codInput || rutas[idx].tipo !== tipoEditActual) {
-                rutas[idx].esRepetido = rutas.some(r => r.numero === codInput && r.tipo === tipoEditActual && r.id !== currentEditingId);
-                rutas[idx].numero = codInput;
+            const item = rutas[idx];
+            item.numero = codInput;
+            item.tipo = tipoEditActual;
+            item.precioEspecial = preInput !== "" ? preInput : null;
+            item.nota = notInput !== "" ? notInput : null;
+
+            if (targetFecha !== fechaSeleccionada) {
+                dbRutas[fechaSeleccionada] = rutas.filter(r => r.id !== currentEditingId);
+                if (dbRutas[fechaSeleccionada].length === 0) delete dbRutas[fechaSeleccionada];
+                if (!dbRutas[targetFecha]) dbRutas[targetFecha] = [];
+                item.esRepetido = dbRutas[targetFecha].some(r => r.numero === codInput && r.tipo === tipoEditActual);
+                dbRutas[targetFecha].push(item);
+                fechaSeleccionada = targetFecha;
+                semanaActiva = getLunesDeFecha(targetFecha);
+                playSound('success');
+                actualizarStorage(false);
+                closeEditModal();
+                showDynamicIsland(`Movido a ${formatearFecha(targetFecha)}`, "📅");
+                return;
             }
-            rutas[idx].tipo = tipoEditActual;
-            rutas[idx].precioEspecial = preInput !== "" ? preInput : null;
-            rutas[idx].nota = notInput !== "" ? notInput : null;
+
+            item.esRepetido = rutas.some(r => r.numero === codInput && r.tipo === tipoEditActual && r.id !== currentEditingId);
             playSound('success');
             actualizarStorage(false);
             closeEditModal();
@@ -2200,7 +2470,7 @@
     };
 
     // =========================================================
-    // 9. RESUMEN Y COPIADO INTELIGENTE
+    // 8. RESUMEN Y COPIADO INTELIGENTE
     // =========================================================
     function seleccionarTodo() {
         playSound('click');
@@ -2281,8 +2551,8 @@
                 return `
                 <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 14px; border-top:0.5px solid var(--separator);">
                     <div>
-                        <div style="font-family:monospace; font-size:16px; font-weight:700;">${i.codigo}</div>
-                        <div style="font-size:11px; color:var(--label-secondary); font-weight:600;">${i.fecha || ''}</div>
+                        <div style="font-family:monospace; font-size:16px; font-weight:700;">${escapeHtml(i.codigo)}</div>
+                        <div style="font-size:11px; color:var(--label-secondary); font-weight:600;">${escapeHtml(i.fecha || '')}</div>
                     </div>
                     <div style="display:flex; align-items:center; gap:10px;">
                         <span style="color:var(--ios-green); font-size:14px; font-weight:800;">S/.${i.precio}</span>
@@ -2303,8 +2573,7 @@
             document.querySelectorAll('.cat-pill').forEach(b => b.classList.remove('active'));
             document.getElementById('tab-' + type).classList.add('active');
             const container = document.getElementById('dynamic-list-container');
-            let content = type === 'pMan' ? htmlPMan : type === 'cMan' ? htmlCMan : type === 'pScan' ? htmlPScan : htmlCScan;
-            container.innerHTML = content;
+            container.innerHTML = type === 'pMan' ? htmlPMan : type === 'cMan' ? htmlCMan : type === 'pScan' ? htmlPScan : htmlCScan;
         };
 
         const totalPScan = pScan.reduce((a,b)=>a+parseFloat(b.precio),0);
@@ -2330,11 +2599,7 @@
         document.getElementById('detalle-breakdown').innerHTML = `
             <div style="background:var(--bg-secondary); border-radius:var(--radius-xl); padding:20px; text-align:center; border:0.5px solid var(--separator); margin-bottom:14px;">
                 <div style="font-size:11px; font-weight:700; color:var(--label-secondary); text-transform:uppercase; letter-spacing:0.6px;">Total Calculado (${granTotalItems} ítems)</div>
-                <div class="bento-money" style="font-size:40px; font-weight:900; letter-spacing:-1px; margin:4px 0 12px 0;">S/. ${mTotal.toFixed(2)}</div>
-                <div style="display:inline-flex; align-items:center; gap:6px; background:var(--bg-primary); padding:6px 12px; border-radius:20px; font-size:12px; font-weight:700; cursor:pointer;" onclick="openSuffixModal()">
-                    <span style="color:var(--label-secondary);">Distrito manual:</span>
-                    <span id="suffix-display" style="color:var(--ios-blue);">${sufijoActual || 'Sin distrito'} ✏️</span>
-                </div>
+                <div class="bento-money" style="font-size:40px; font-weight:900; letter-spacing:-1px; margin:4px 0 0 0;">S/. ${mTotal.toFixed(2)}</div>
             </div>
 
             ${excelButtons}
@@ -2342,19 +2607,19 @@
             <div class="cat-pill-grid">
                 <button id="tab-pMan" class="cat-pill" onclick="showDynamicList('pMan')">
                     <div style="font-size:12px; font-weight:700; color:var(--ios-orange);">✏️ Pedidos Manual</div>
-                    <div style="font-size:16px; font-weight:800; margin-top:2px;">${pMan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalPMan.toFixed(2)}</span></div>
+                    <div style="font-size:16px; font-weight:800; margin-top:2px; color:var(--label-primary);">${pMan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalPMan.toFixed(2)}</span></div>
                 </button>
                 <button id="tab-cMan" class="cat-pill" onclick="showDynamicList('cMan')">
                     <div style="font-size:12px; font-weight:700; color:var(--ios-orange);">⚠️ Casos Manual</div>
-                    <div style="font-size:16px; font-weight:800; margin-top:2px;">${cMan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalCMan.toFixed(2)}</span></div>
+                    <div style="font-size:16px; font-weight:800; margin-top:2px; color:var(--label-primary);">${cMan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalCMan.toFixed(2)}</span></div>
                 </button>
                 <button id="tab-pScan" class="cat-pill" onclick="showDynamicList('pScan')">
                     <div style="font-size:12px; font-weight:700; color:var(--ios-blue);">📦 Pedidos Scan</div>
-                    <div style="font-size:16px; font-weight:800; margin-top:2px;">${pScan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalPScan.toFixed(2)}</span></div>
+                    <div style="font-size:16px; font-weight:800; margin-top:2px; color:var(--label-primary);">${pScan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalPScan.toFixed(2)}</span></div>
                 </button>
                 <button id="tab-cScan" class="cat-pill" onclick="showDynamicList('cScan')">
                     <div style="font-size:12px; font-weight:700; color:var(--ios-teal);">📂 Casos Scan</div>
-                    <div style="font-size:16px; font-weight:800; margin-top:2px;">${cScan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalCScan.toFixed(2)}</span></div>
+                    <div style="font-size:16px; font-weight:800; margin-top:2px; color:var(--label-primary);">${cScan.length} <span style="font-size:12px; color:var(--label-secondary); font-weight:600;">• S/.${totalCScan.toFixed(2)}</span></div>
                 </button>
             </div>
 
@@ -2397,11 +2662,16 @@
     };
 
     // =========================================================
-    // 10. OCR CÁMARA E INGRESO MANUAL
+    // 9. OCR CÁMARA E INGRESO MANUAL MÚLTIPLE
     // =========================================================
     document.getElementById('camera-input').onchange = async function() {
         const files = Array.from(this.files);
         if (files.length === 0) return;
+
+        if (typeof Tesseract === 'undefined') {
+            this.value = "";
+            return await showCustomAlert("El motor OCR aún está cargando o no está disponible sin conexión. Usa Ingreso Manual mientras tanto.", "OCR no disponible", "⚠️");
+        }
 
         const scanBtn = document.getElementById('scan-btn');
         const pLine = document.getElementById('progress-line');
@@ -2411,6 +2681,8 @@
         scanBtn.innerHTML = `<span style="font-size:15px; font-weight:900;">0%</span>`;
         pLine.style.opacity = "1";
         playSound('click');
+
+        let nuevos = 0, repetidos = 0;
 
         for (let i = 0; i < files.length; i++) {
             try {
@@ -2426,19 +2698,32 @@
                 
                 let fechaHoja = fechaSeleccionada;
                 const regexFecha = /(\d{1,2})[\/\- ](\d{1,2})[\/\- ](\d{2,4})/.exec(text);
-                if(regexFecha) {
-                    let d = regexFecha[1].padStart(2, '0'), m = regexFecha[2].padStart(2, '0'), a = regexFecha[3];
-                    if(a.length === 2) a = "20" + a;
-                    fechaHoja = `${a}-${m}-${d}`;
-                    fechaSeleccionada = fechaHoja;
-                    semanaActiva = getLunesDeFecha(fechaHoja);
+                if (regexFecha) {
+                    let dNum = parseInt(regexFecha[1], 10);
+                    let mNum = parseInt(regexFecha[2], 10);
+                    let aStr = regexFecha[3];
+                    if (aStr.length === 2) aStr = "20" + aStr;
+                    let aNum = parseInt(aStr, 10);
+                    if (mNum >= 1 && mNum <= 12 && dNum >= 1 && dNum <= 31 && aNum >= 2020 && aNum <= 2035) {
+                        const checkDt = new Date(aNum, mNum - 1, dNum);
+                        if (checkDt.getMonth() === mNum - 1 && checkDt.getDate() === dNum) {
+                            fechaHoja = `${aNum}-${String(mNum).padStart(2, '0')}-${String(dNum).padStart(2, '0')}`;
+                            fechaSeleccionada = fechaHoja;
+                            semanaActiva = getLunesDeFecha(fechaHoja);
+                        }
+                    }
                 }
                 
                 text.split('\n').forEach(linea => {
-                    const regexNum = /(?:0)?(1\d{7,10})/.exec(linea);
-                    if (regexNum) {
-                        const esCaso = linea.toUpperCase().includes("CASO") || linea.toUpperCase().includes("OP") || linea.startsWith('0');
-                        guardarRuta(regexNum[1], esCaso ? 'CASO' : 'PEDIDO', fechaHoja, null, false);
+                    const regexNum = /(?:0)?(1\d{7,10})/g;
+                    let m;
+                    while ((m = regexNum.exec(linea)) !== null) {
+                        const esCaso = linea.toUpperCase().includes("CASO") || linea.toUpperCase().includes("OP") || m[0].startsWith('0');
+                        const prevLen = (dbRutas[fechaHoja] || []).length;
+                        guardarRuta(m[1], esCaso ? 'CASO' : 'PEDIDO', fechaHoja, null, false);
+                        const added = (dbRutas[fechaHoja] || [])[prevLen];
+                        if (added && added.esRepetido) repetidos++;
+                        else nuevos++;
                     }
                 });
             } catch (err) { playSound('error'); }
@@ -2447,9 +2732,23 @@
         scanBtn.classList.remove('loading');
         scanBtn.innerHTML = origHTML;
         setTimeout(() => { pLine.style.opacity = "0"; setTimeout(() => pLine.style.width = "0%", 300); }, 400);
-        playSound('success');
-        showDynamicIsland("Escaneo completado", "📷");
+        if (nuevos + repetidos === 0) {
+            playSound('error');
+            showDynamicIsland("No se detectaron códigos", "⚠️", 3000);
+        } else {
+            playSound('success');
+            const msg = repetidos > 0 ? `${nuevos} nuevos • ${repetidos} rep.` : `${nuevos} códigos agregados`;
+            showDynamicIsland(msg, "📷", 3200);
+        }
         this.value = "";
+    };
+
+    window.actualizarContadorManual = function() {
+        const val = document.getElementById('manualInput').value || '';
+        const matches = val.match(/\d+[cC]?/gi) || [];
+        const btn = document.getElementById('btn-manual-bulk');
+        if (!btn) return;
+        btn.innerText = matches.length > 0 ? `Revisar y Agregar (${matches.length})` : 'Revisar y Agregar';
     };
 
     window.procesarIngresoManual = async function() {
@@ -2466,6 +2765,7 @@
         }
         if (manualCandidates.length > 0) {
             document.getElementById('manualInput').value = "";
+            actualizarContadorManual();
             renderManualModal();
             openManualReview();
             playSound('success');
@@ -2474,36 +2774,6 @@
             await showCustomAlert("No se detectaron códigos numéricos válidos.", "Sin Códigos", "⚠️");
         }
     };
-
-    async function processManualImage(inputElement) {
-        const files = Array.from(inputElement.files);
-        if (files.length === 0) return;
-        showDynamicIsland("Analizando imagen...", "🔍", 4000);
-        manualCandidates = [];
-        try {
-            for (let i = 0; i < files.length; i++) {
-                const { data: { text } } = await Tesseract.recognize(files[i], 'spa+eng');
-                const regex = /\b1\d{7}\b/g;
-                let match;
-                while ((match = regex.exec(text)) !== null) {
-                    const ctx = text.substring(Math.max(0, match.index - 20), match.index + 20).toUpperCase();
-                    manualCandidates.push({ id: Math.random().toString(36), code: match[0], type: (ctx.includes('CASO') || ctx.includes('OP')) ? 'CASO' : 'PEDIDO' });
-                }
-            }
-            if (manualCandidates.length > 0) {
-                renderManualModal();
-                openManualReview();
-                playSound('success');
-            } else {
-                playSound('error');
-                await showCustomAlert("No se encontraron códigos de 8 dígitos en la imagen.", "Sin Resultados", "⚠️");
-            }
-        } catch (err) { playSound('error'); }
-        inputElement.value = "";
-    }
-
-    document.getElementById('manual-cam').onchange = function() { processManualImage(this); };
-    document.getElementById('manual-gallery').onchange = function() { processManualImage(this); };
 
     function openManualReview() {
         document.getElementById('manual-sheet').classList.remove('active');
@@ -2525,7 +2795,7 @@
             div.style.cssText = "background:var(--bg-secondary); padding:12px 14px; margin-bottom:8px; border-radius:14px; display:flex; align-items:center; gap:10px; border:0.5px solid var(--separator);";
             const isCaso = item.type === 'CASO';
             div.innerHTML = `
-                <input type="text" value="${item.code}" onchange="manualCandidates[${index}].code=this.value" style="flex:1; border:none; background:transparent; font-family:monospace; font-size:17px; font-weight:700; color:var(--label-primary); outline:none; min-width:0;">
+                <input type="text" value="${escapeHtml(item.code)}" onchange="manualCandidates[${index}].code=this.value" style="flex:1; border:none; background:transparent; font-family:monospace; font-size:17px; font-weight:700; color:var(--label-primary); outline:none; min-width:0;">
                 <button onclick="manualCandidates[${index}].type='${isCaso ? 'PEDIDO' : 'CASO'}'; renderManualModal();" style="border:none; padding:6px 12px; border-radius:10px; font-size:11px; font-weight:800; cursor:pointer; background:${isCaso ? 'var(--tint-orange)' : 'var(--tint-blue)'}; color:${isCaso ? 'var(--ios-orange)' : 'var(--ios-blue)'};">${item.type}</button>
                 <button onclick="manualCandidates.splice(${index},1); renderManualModal();" class="del-circle">✕</button>
             `;
@@ -2542,7 +2812,7 @@
     }
 
     // =========================================================
-    // 11. PROMEDIO DIARIO Y GRÁFICOS CHART.JS (POR SEMANA ACTIVA)
+    // 10. PROMEDIO DIARIO Y GRÁFICOS CHART.JS
     // =========================================================
     function calcularPromedio() {
         let diasActivos = 0, totalHistorico = 0;
@@ -2590,25 +2860,30 @@
         });
         const chartCounts = chartDates.map(d => (dbRutas[d] || []).filter(r => !r.esRepetido).length);
         const isDark = document.body.classList.contains('dark-mode');
-        const tickColor = '#8e8e93';
+        const tickColor = isDark ? '#d1d1d6' : '#5c5c60';
+        const lineColor = isDark ? '#409cff' : '#007aff';
+        const tooltipBg = isDark ? '#2c2c2e' : '#1c1c1e';
 
         const ctxHistory = document.getElementById('historyChart');
         if (ctxHistory) {
             if (historyChartInstance) historyChartInstance.destroy();
             const ctx = ctxHistory.getContext('2d');
-            const grad = ctx.createLinearGradient(0, 0, 0, 100);
-            grad.addColorStop(0, 'rgba(0, 122, 255, 0.35)');
-            grad.addColorStop(1, 'rgba(0, 122, 255, 0.0)');
+            const grad = ctx.createLinearGradient(0, 0, 0, 105);
+            grad.addColorStop(0, isDark ? 'rgba(64, 156, 255, 0.38)' : 'rgba(0, 122, 255, 0.32)');
+            grad.addColorStop(1, 'rgba(64, 156, 255, 0.0)');
             historyChartInstance = new Chart(ctx, {
                 type: 'line',
                 data: {
                     labels: barLabels,
-                    datasets: [{ data: chartCounts, borderColor: '#007aff', backgroundColor: grad, borderWidth: 2.5, pointRadius: 3.5, fill: true, tension: 0.4 }]
+                    datasets: [{ data: chartCounts, borderColor: lineColor, backgroundColor: grad, pointBackgroundColor: lineColor, borderWidth: 2.5, pointRadius: 3.5, fill: true, tension: 0.4 }]
                 },
                 options: {
                     responsive: true, maintainAspectRatio: false,
                     scales: { x: { grid: { display: false }, ticks: { color: tickColor, font: {size: 10, weight: '700'} } }, y: { display: false, beginAtZero: true } },
-                    plugins: { legend: { display: false } }
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: { backgroundColor: tooltipBg, titleColor: '#ffffff', bodyColor: '#f5f5f7', padding: 8, cornerRadius: 8 }
+                    }
                 }
             });
         }
@@ -2621,11 +2896,14 @@
                 type: 'doughnut',
                 data: {
                     labels: chartDates.map((d, i) => `${barLabels[i]} (${chartCounts[i]})`),
-                    datasets: [{ data: chartEarnings, backgroundColor: ['#007aff', '#ff9500', '#5856d6', '#ff3b30', '#34c759', '#30b0c7', '#af52de'], borderWidth: 2, borderColor: isDark ? '#1c1c1e' : '#ffffff' }]
+                    datasets: [{ data: chartEarnings, backgroundColor: ['#409cff', '#ff9f0a', '#7d7aff', '#ff6961', '#32d74b', '#64d2ff', '#bf5af2'], borderWidth: 2, borderColor: isDark ? '#1c1c1e' : '#ffffff' }]
                 },
                 options: {
-                    responsive: true, maintainAspectRatio: false, cutout: '72%',
-                    plugins: { legend: { position: 'right', labels: { color: tickColor, boxWidth: 10, usePointStyle: true, font: { size: 11, weight: '600' } } } }
+                    responsive: true, maintainAspectRatio: false, cutout: '70%',
+                    plugins: {
+                        legend: { position: 'right', labels: { color: tickColor, boxWidth: 10, usePointStyle: true, font: { size: 11, weight: '600' } } },
+                        tooltip: { backgroundColor: tooltipBg, titleColor: '#ffffff', bodyColor: '#f5f5f7', padding: 8, cornerRadius: 8 }
+                    }
                 }
             });
         }
@@ -2637,8 +2915,8 @@
                 if (r.nota) {
                     notesHtml += `
                         <div class="note-urgent-item" onclick="goToSearchResult('${f}', ${r.id})">
-                            <div style="font-weight:700;">${r.numero} <span style="opacity:0.7;">(${formatearFecha(f)})</span></div>
-                            <div style="margin-top:2px;">${r.nota}</div>
+                            <div style="font-weight:700; color:var(--label-primary);">${escapeHtml(r.numero)} <span style="color:var(--label-secondary); font-weight:600;">(${formatearFecha(f)})</span></div>
+                            <div style="margin-top:2px; color:var(--label-primary);">${escapeHtml(r.nota)}</div>
                         </div>`;
                 }
             });
@@ -2647,39 +2925,71 @@
     }
 
     // =========================================================
-    // 12. SPOTLIGHT SEARCH
+    // 11. SPOTLIGHT SEARCH
     // =========================================================
+    function closeSearch() {
+        const overlay = document.getElementById('search-overlay');
+        const bar = document.getElementById('floating-search-bar');
+        if (!bar.classList.contains('active')) return;
+        const input = document.getElementById('global-search');
+        const results = document.getElementById('search-results');
+        const clearBtn = document.getElementById('search-clear-btn');
+        bar.classList.remove('active');
+        overlay.classList.remove('active');
+        input.blur();
+        input.value = '';
+        results.style.display = 'none';
+        if (clearBtn) clearBtn.style.display = 'none';
+    }
+
     function toggleSearch() {
         const overlay = document.getElementById('search-overlay');
         const bar = document.getElementById('floating-search-bar');
         const input = document.getElementById('global-search');
-        const results = document.getElementById('search-results');
         if (bar.classList.contains('active')) {
-            bar.classList.remove('active'); overlay.classList.remove('active');
-            input.value = ''; results.style.display = 'none';
+            closeSearch();
         } else {
-            bar.classList.add('active'); overlay.classList.add('active');
+            bar.classList.add('active');
+            overlay.classList.add('active');
             setTimeout(() => input.focus(), 100);
         }
         playSound('click');
     }
 
+    window.clearGlobalSearch = function() {
+        const input = document.getElementById('global-search');
+        input.value = '';
+        document.getElementById('search-clear-btn').style.display = 'none';
+        document.getElementById('search-results').style.display = 'none';
+        input.focus();
+    };
+
     function handleGlobalSearch(e) {
         const term = e.target.value.trim().toLowerCase();
         const resDiv = document.getElementById('search-results');
+        const clearBtn = document.getElementById('search-clear-btn');
+        if (clearBtn) clearBtn.style.display = term.length > 0 ? 'flex' : 'none';
         if (term.length < 2) { resDiv.style.display = 'none'; return; }
 
         let matches = [];
         for (let f in dbRutas) {
-            dbRutas[f].forEach(r => { if (r.numero.toLowerCase().includes(term)) matches.push({ fecha: f, item: r }); });
+            dbRutas[f].forEach(r => {
+                const inNum = String(r.numero || '').toLowerCase().includes(term);
+                const inNota = String(r.nota || '').toLowerCase().includes(term);
+                const inTag = String(r.notaMasiva || '').toLowerCase().includes(term);
+                if (inNum || inNota || inTag) matches.push({ fecha: f, item: r });
+            });
         }
         resDiv.style.display = 'block';
-        resDiv.innerHTML = matches.length > 0 ? matches.map(m => `
+        resDiv.innerHTML = matches.length > 0 ? matches.map(m => {
+            const extra = m.item.nota ? ` • 📝 ${escapeHtml(m.item.nota)}` : (m.item.notaMasiva ? ` • 🏷️ ${escapeHtml(m.item.notaMasiva)}` : '');
+            const dupBadge = m.item.esRepetido ? `<span class="ios-tag" style="background:var(--tint-red); color:var(--ios-red); margin-left:6px;">DUP</span>` : '';
+            return `
             <div onclick="goToSearchResult('${m.fecha}', ${m.item.id})" style="padding:10px; border-bottom:0.5px solid var(--separator); cursor:pointer;">
-                <div style="font-family:monospace; font-weight:700; font-size:15px;">${m.item.numero}</div>
-                <div style="font-size:11px; color:var(--label-secondary);">${formatearFecha(m.fecha)} • ${m.item.tipo}</div>
-            </div>
-        `).join('') : `<div style="padding:14px; text-align:center; color:var(--label-secondary); font-size:13px;">Sin coincidencias</div>`;
+                <div style="font-family:monospace; font-weight:700; font-size:15px; color:var(--label-primary); display:flex; align-items:center;">${escapeHtml(m.item.numero)}${dupBadge}</div>
+                <div style="font-size:11px; color:var(--label-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${formatearFecha(m.fecha)} • ${escapeHtml(m.item.tipo)}${extra}</div>
+            </div>`;
+        }).join('') : `<div style="padding:14px; text-align:center; color:var(--label-secondary); font-size:13px;">Sin coincidencias</div>`;
     }
 
     function goToSearchResult(fecha, id) {
@@ -2690,8 +3000,7 @@
         document.getElementById('flt-ALL').classList.add('active');
         renderizarTodo(true);
         
-        document.getElementById('floating-search-bar').classList.remove('active');
-        document.getElementById('search-overlay').classList.remove('active');
+        closeSearch();
         document.getElementById('average-details-wrapper').classList.remove('open');
 
         setTimeout(() => {
@@ -2705,7 +3014,7 @@
     }
 
     // =========================================================
-    // 13. CONFIGURACIÓN, BACKUP, ARCHIVOS DOMINGO Y TXT
+    // 12. CONFIGURACIÓN, BACKUP, ARCHIVOS DOMINGO Y EXPORTACIÓN
     // =========================================================
     async function cambiarPrecio() {
         const n = await showCustomPrompt("Precio base por pedido (S/.):", precioPorPedido, "Precio Base", "💵");
@@ -2736,9 +3045,7 @@
         if (val !== null) {
             sufijoActual = val.trim();
             localStorage.setItem('goSufijo', sufijoActual);
-            const lbl1 = document.getElementById('suffix-display');
             const lbl2 = document.getElementById('cc-suffix-lbl');
-            if(lbl1) lbl1.innerText = `${sufijoActual || 'Sin distrito'} ✏️`;
             if(lbl2) lbl2.innerText = sufijoActual || 'Sin distrito';
             playSound('success');
             showDynamicIsland("Distrito actualizado", "📍");
@@ -2763,8 +3070,8 @@
             html += `<div style="background:var(--bg-secondary); border-radius:14px; border:0.5px solid var(--separator); overflow:hidden;">`;
             dbArchivoDomingo.items.forEach((r, idx) => {
                 html += `<div style="display:flex; justify-content:space-between; padding:12px 14px; ${idx > 0 ? 'border-top:0.5px solid var(--separator);' : ''}">
-                    <span style="font-family:monospace; font-weight:700;">${r.codigo}</span>
-                    <span class="ios-tag ${r.tipo === 'CASO' ? 'caso' : 'pedido'}">${r.tipo}</span>
+                    <span style="font-family:monospace; font-weight:700;">${escapeHtml(r.codigo)}</span>
+                    <span class="ios-tag ${r.tipo === 'CASO' ? 'caso' : 'pedido'}">${escapeHtml(r.tipo)}</span>
                 </div>`;
             });
             html += `</div>`;
@@ -2784,7 +3091,8 @@
 
     function renderPastWeeks() {
         const container = document.getElementById('past-weeks-container');
-        let pastWeeks = JSON.parse(localStorage.getItem('goPastWeeks')) || [];
+        let pastWeeks = [];
+        try { pastWeeks = JSON.parse(localStorage.getItem('goPastWeeks')) || []; } catch(e) {}
         if (pastWeeks.length === 0) {
             container.innerHTML = '<div style="text-align:center; color:var(--label-secondary); font-size:12px; padding:12px;">Aún no hay semanas cerradas.</div>';
             return;
@@ -2801,8 +3109,18 @@
     }
 
     async function exportarBackupLocal() {
-        const data = JSON.stringify(dbRutas);
-        const fileName = `GoBackup_Semana_${getLunesSemanaActual()}.json`;
+        const bundle = {
+            version: '9.1',
+            exportedAt: new Date().toISOString(),
+            dbRutas,
+            precioPorPedido,
+            metaSemanal,
+            sufijoActual,
+            pastWeeks: JSON.parse(localStorage.getItem('goPastWeeks') || '[]'),
+            dbArchivoDomingo
+        };
+        const data = JSON.stringify(bundle, null, 2);
+        const fileName = `GoBackup_${getLocalISO()}.json`;
         if (window.showDirectoryPicker) {
             try {
                 if (!dirHandle) {
@@ -2818,7 +3136,7 @@
                 await writable.write(data);
                 await writable.close();
                 playSound('success');
-                showDynamicIsland("Backup guardado en carpeta", "💾");
+                showDynamicIsland("Backup completo guardado", "💾");
                 return;
             } catch (err) { dirHandle = null; }
         }
@@ -2827,7 +3145,7 @@
         a.download = fileName;
         a.click();
         playSound('success');
-        showDynamicIsland("Backup descargado", "💾");
+        showDynamicIsland("Backup completo descargado", "💾");
     }
 
     function importarBackupLocal(input) {
@@ -2837,8 +3155,36 @@
         reader.onload = async (e) => {
             try {
                 const json = JSON.parse(e.target.result);
+                if (!json || typeof json !== 'object') throw new Error('Invalid');
+                const isBundle = json.dbRutas && typeof json.dbRutas === 'object';
                 if (await showCustomConfirm("Esto reemplazará tus registros actuales con los del respaldo. ¿Continuar?", "Restaurar Backup", "📂")) {
-                    dbRutas = json;
+                    if (isBundle) {
+                        dbRutas = json.dbRutas;
+                        if (typeof json.precioPorPedido === 'number' && json.precioPorPedido > 0) {
+                            precioPorPedido = json.precioPorPedido;
+                            localStorage.setItem('precioGo', precioPorPedido);
+                            document.getElementById('lbl-precio-base').innerText = `S/. ${precioPorPedido.toFixed(2)}`;
+                        }
+                        if (typeof json.metaSemanal === 'number' && json.metaSemanal > 0) {
+                            metaSemanal = json.metaSemanal;
+                            localStorage.setItem('metaGo', metaSemanal);
+                            document.getElementById('lbl-meta-base').innerText = `S/. ${metaSemanal.toFixed(0)}`;
+                        }
+                        if (typeof json.sufijoActual === 'string') {
+                            sufijoActual = json.sufijoActual;
+                            localStorage.setItem('goSufijo', sufijoActual);
+                            document.getElementById('cc-suffix-lbl').innerText = sufijoActual || 'Sin distrito';
+                        }
+                        if (Array.isArray(json.pastWeeks)) {
+                            localStorage.setItem('goPastWeeks', JSON.stringify(json.pastWeeks));
+                        }
+                        if (json.dbArchivoDomingo) {
+                            dbArchivoDomingo = json.dbArchivoDomingo;
+                            localStorage.setItem('rutasGoDomingo', JSON.stringify(dbArchivoDomingo));
+                        }
+                    } else {
+                        dbRutas = json;
+                    }
                     actualizarStorage(false);
                     closeControlCenter();
                     playSound('success');
@@ -2853,12 +3199,16 @@
         input.value = '';
     }
 
-    async function descargarTxtProfesional() {
+    function obtenerFechasExportacion() {
         const checks = document.querySelectorAll('.day-checkbox:checked');
-        let fechasExportar = checks.length > 0 ? Array.from(checks).map(c => c.value) : (dbRutas[fechaSeleccionada]?.length ? [fechaSeleccionada] : []);
+        if (checks.length > 0) return Array.from(checks).map(c => c.value).sort();
+        return (dbRutas[fechaSeleccionada] && dbRutas[fechaSeleccionada].length > 0) ? [fechaSeleccionada] : [];
+    }
+
+    async function descargarTxtProfesional() {
+        const fechasExportar = obtenerFechasExportacion();
         if (fechasExportar.length === 0) return await showCustomAlert("No hay registros para exportar.", "Sin Datos", "⚠️");
 
-        fechasExportar.sort();
         let txt = `========================================\n       REPORTE DE ENTREGAS GO!\n========================================\nGenerado: ${new Date().toLocaleString()}\nPrecio Base: S/. ${precioPorPedido.toFixed(2)}\n\n`;
         let granTotal = 0, granItems = 0;
 
@@ -2870,7 +3220,7 @@
             clean.forEach((r, i) => {
                 let p = r.precioEspecial ? parseFloat(r.precioEspecial) : precioPorPedido;
                 subDia += p;
-                txt += ` ${(i+1).toString().padStart(2,'0')}. [${r.tipo}] ${r.numero} - S/.${p.toFixed(2)}${r.esManual ? ' (MANUAL)' : ''}\n`;
+                txt += ` ${(i+1).toString().padStart(2,'0')}. [${r.tipo}] ${r.numero} - S/.${p.toFixed(2)}${r.esManual ? ' (MANUAL)' : ''}${r.nota ? ` | ${r.nota}` : ''}\n`;
             });
             txt += ` SUBTOTAL: S/. ${subDia.toFixed(2)}\n\n`;
             granTotal += subDia; granItems += clean.length;
@@ -2885,8 +3235,53 @@
         showDynamicIsland("Reporte TXT descargado", "📄");
     }
 
+    window.exportarExcelReporte = async function() {
+        const fechasExportar = obtenerFechasExportacion();
+        if (fechasExportar.length === 0) return await showCustomAlert("No hay registros para exportar.", "Sin Datos", "⚠️");
+
+        const rows = [];
+        let granTotal = 0;
+        fechasExportar.forEach(f => {
+            (dbRutas[f] || []).filter(r => !r.esRepetido).forEach(r => {
+                const precio = r.precioEspecial ? parseFloat(r.precioEspecial) : precioPorPedido;
+                granTotal += precio;
+                rows.push({
+                    Fecha: f,
+                    Dia: formatearFecha(f),
+                    Codigo: r.numero,
+                    Tipo: r.tipo,
+                    Origen: r.esManual ? 'MANUAL' : 'ESCANEO',
+                    Distrito: r.esManual ? (sufijoActual || '') : '',
+                    Precio: Number(precio.toFixed(2)),
+                    Etiqueta: r.notaMasiva || '',
+                    Nota: r.nota || ''
+                });
+            });
+        });
+        if (rows.length === 0) return await showCustomAlert("No hay registros válidos para exportar.", "Sin Datos", "⚠️");
+
+        if (typeof XLSX !== 'undefined') {
+            rows.push({ Fecha: 'TOTAL', Dia: '', Codigo: `${rows.length} ítems`, Tipo: '', Origen: '', Distrito: '', Precio: Number(granTotal.toFixed(2)), Etiqueta: '', Nota: '' });
+            const ws = XLSX.utils.json_to_sheet(rows);
+            const wb = XLSX.utils.book_new();
+            XLSX.utils.book_append_sheet(wb, ws, 'Entregas');
+            XLSX.writeFile(wb, `Reporte_Go_${getLocalISO()}.xlsx`);
+            playSound('success');
+            showDynamicIsland("Reporte Excel descargado", "📗");
+        } else {
+            const headers = Object.keys(rows[0]);
+            const csv = [headers.join(','), ...rows.map(r => headers.map(h => `"${String(r[h]).replace(/"/g, '""')}"`).join(','))].join('\n');
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8' }));
+            a.download = `Reporte_Go_${getLocalISO()}.csv`;
+            a.click();
+            playSound('success');
+            showDynamicIsland("CSV descargado (offline)", "📄");
+        }
+    };
+
     // =========================================================
-    // 14. AUDITORÍA EXCEL Y CIERRE DE SEMANA SELECTIVO
+    // 13. AUDITORÍA EXCEL Y CIERRE DE SEMANA SELECTIVO
     // =========================================================
     const COLS = { DATE: 1, GUIDE: 9, NAME: 13, PRICE: 22, BONUS: 23, OTHER_BONUS: 24 };
 
@@ -2960,7 +3355,6 @@
             localStorage.setItem('excelGoRaw', JSON.stringify(dbExcels));
             setTimeout(() => {
                 overlay.classList.remove('active');
-                if (!datosComparacion || datosComparacion.length === 0) prepararDatosComparacionSemana(semanaActiva);
                 ejecutarAuditoria();
                 playSound('success');
                 bar.style.width = "0%"; text.innerText = "0%";
@@ -3064,7 +3458,7 @@
 
         document.getElementById('audit-financial-summary').innerHTML = `
             <div style="background:var(--bg-secondary); border-radius:var(--radius-xl); padding:18px; border:0.5px solid var(--separator); margin-bottom:14px;">
-                <div style="font-size:12px; color:var(--label-secondary); text-align:center; margin-bottom:12px;">Conductor: <b style="color:var(--label-primary);">${data.nombre}</b></div>
+                <div style="font-size:12px; color:var(--label-secondary); text-align:center; margin-bottom:12px;">Conductor: <b style="color:var(--label-primary);">${escapeHtml(data.nombre)}</b></div>
                 <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
                     <div style="background:var(--bg-primary); padding:12px; border-radius:12px;">
                         <div style="font-size:10px; font-weight:700; color:var(--label-secondary);">CÁLCULO APP</div>
@@ -3105,7 +3499,7 @@
                 <div style="padding:10px; display:grid; grid-template-columns:1fr 1fr; gap:8px; max-height:200px; overflow-y:auto;">
                     ${data.faltantes.map(f => `
                         <div onclick="copiarCodigoManual('${f.codigo}')" style="background:var(--bg-primary); padding:8px 10px; border-radius:10px; display:flex; justify-content:space-between; align-items:center; cursor:pointer;">
-                            <div><div style="font-size:10px; color:var(--label-secondary);">${f.fecha || ''}</div><b style="font-family:monospace; color:var(--ios-red);">${f.codigo}</b></div>
+                            <div><div style="font-size:10px; color:var(--label-secondary);">${escapeHtml(f.fecha || '')}</div><b style="font-family:monospace; color:var(--ios-red);">${escapeHtml(f.codigo)}</b></div>
                             <span>📋</span>
                         </div>`).join('')}
                 </div>
@@ -3119,7 +3513,7 @@
             <div style="background:var(--bg-secondary); border-radius:var(--radius-lg); border:0.5px solid var(--separator); overflow:hidden; margin-bottom:14px;">
                 <div style="padding:10px 14px; background:var(--tint-blue); font-size:12px; font-weight:800; color:var(--ios-blue);">ℹ️ EXTRAS EN EXCEL (${data.sobrantes.length})</div>
                 <div style="padding:10px; display:grid; grid-template-columns:1fr 1fr; gap:8px; max-height:160px; overflow-y:auto;">
-                    ${data.sobrantes.map(s => `<div onclick="copiarCodigo('${s}')" style="background:var(--bg-primary); padding:8px 10px; border-radius:10px; display:flex; justify-content:space-between; font-family:monospace; font-weight:700; cursor:pointer;"><span>${s}</span><span>📋</span></div>`).join('')}
+                    ${data.sobrantes.map(s => `<div onclick="copiarCodigo('${s}')" style="background:var(--bg-primary); padding:8px 10px; border-radius:10px; display:flex; justify-content:space-between; font-family:monospace; font-weight:700; cursor:pointer;"><span>${escapeHtml(s)}</span><span>📋</span></div>`).join('')}
                 </div>
             </div>`;
         }
@@ -3139,18 +3533,19 @@
                 const tot = r.basePrice + r.bonus + (r.otherBonus || 0);
                 return `<div style="display:flex; justify-content:space-between; align-items:center; padding:10px 14px; ${i > 0 ? 'border-top:0.5px solid var(--separator);' : ''}">
                     <div>
-                        <div style="font-family:monospace; font-weight:700; font-size:14px;">${r.codigo || 'BONO / MANUAL'}</div>
-                        <div style="font-size:11px; color:var(--label-secondary);">${r.dateStr || ''} ${r.bonus > 0 ? `• Bono S/.${r.bonus}` : ''} ${r.otherBonus > 0 ? `• Extra S/.${r.otherBonus}` : ''}</div>
+                        <div style="font-family:monospace; font-weight:700; font-size:14px; color:var(--label-primary);">${escapeHtml(r.codigo || 'BONO / MANUAL')}</div>
+                        <div style="font-size:11px; color:var(--label-secondary);">${escapeHtml(r.dateStr || '')} ${r.bonus > 0 ? `• Bono S/.${r.bonus}` : ''} ${r.otherBonus > 0 ? `• Extra S/.${r.otherBonus}` : ''}</div>
                     </div>
                     <div style="display:flex; align-items:center; gap:8px;">
                         <b style="color:var(--ios-green); font-size:13px;">S/.${tot.toFixed(2)}</b>
-                        ${r.codigo ? `<button onclick="copiarCodigo('${r.codigo}')" style="border:none; background:var(--bg-primary); padding:6px 8px; border-radius:8px; cursor:pointer;">📋</button>` : ''}
+                        ${r.codigo ? `<button class="audit-copy-btn" onclick="copiarCodigo('${escapeHtml(r.codigo)}')" aria-label="Copiar código">📋</button>` : ''}
                     </div>
                 </div>`;
             }).join('') + `</div>`;
     }
 
     function filterAuditTable() {
+        if (!datosAuditoriaRender) return;
         const term = document.getElementById('audit-search-input').value.toUpperCase();
         if (!term) return renderAuditTable(datosAuditoriaRender.userExcelRows);
         renderAuditTable(datosAuditoriaRender.allExcelRows.filter(r =>
@@ -3160,7 +3555,7 @@
         ));
     }
 
-    // Cierre de Semana Selectivo (Cierra solo la semana auditada y mantiene intacta la actual)
+    // Cierre de Semana Selectivo
     window.prepararCierreSemana = async function(esPerfecto) {
         const targetWeek = semanaAuditada || semanaActiva;
         const hayOtrasSemanas = getAllWeeks().some(w => w !== targetWeek);
@@ -3192,7 +3587,8 @@
         localStorage.setItem('goLastWeekTotal', totalAuditado);
         localStorage.setItem('goLastWeekDate', Date.now());
 
-        let pastWeeks = JSON.parse(localStorage.getItem('goPastWeeks')) || [];
+        let pastWeeks = [];
+        try { pastWeeks = JSON.parse(localStorage.getItem('goPastWeeks')) || []; } catch(e) {}
         pastWeeks.push({ id: Date.now(), date: new Date().toISOString(), total: totalAuditado, meta: metaSemanal, count: totalItemsSemana });
         localStorage.setItem('goPastWeeks', JSON.stringify(pastWeeks));
 
